@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-lookalike-company-finder"
+        "@mambalabsdev/mcp-lookalike-company-finder@1.0.2"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"

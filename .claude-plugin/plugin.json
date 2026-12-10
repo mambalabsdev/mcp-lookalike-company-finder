@@ -1,0 +1,47 @@
+{
+  "name": "mamba-lookalike-company-finder",
+  "displayName": "Lookalike Company Finder",
+  "version": "1.0.2",
+  "description": "MCP server for Lookalike Company Finder. Find companies similar to your best customers or a competitor, ranked by a 0 to 100 similarity score with the evidence behind it. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/lookalike-company-finder",
+  "repository": "https://github.com/mambalabsdev/mcp-lookalike-company-finder",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "lookalike-companies",
+    "similar-companies",
+    "competitors",
+    "tam",
+    "apify"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/lookalike-company-finder",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-lookalike-company-finder/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-lookalike-company-finder": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-lookalike-company-finder@1.0.2"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
