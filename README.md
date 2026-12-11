@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs [Lookalike Companies from Seed Domains](https://apify.com/mambalabs/lookalike-company-finder) actor on Apify. Give it seed company domains. Each run returns similar companies ranked by a similarity score, with the evidence behind each score and a one sentence match reason.
 
+![Lookalike Companies from Seed Domains output sample](docs/screenshots/lookalike-company-finder.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
